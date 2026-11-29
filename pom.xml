@@ -23,7 +23,6 @@
     <name>Jinahya</name>
     <url>https://github.com/jinahya</url>
   </organization>
-
   <licenses>
     <license>
       <name>Apache-2.0</name>
@@ -196,7 +195,6 @@
         </plugin>
       </plugins>
     </pluginManagement>
-
     <plugins>
       <plugin>
         <!-- what every project requires; a project adds its own rules, dependency convergence among them -->
