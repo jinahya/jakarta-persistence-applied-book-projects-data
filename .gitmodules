@@ -1,0 +1,48 @@
+[submodule "db2-sample-database-jakarta-data"]
+	path = db2-sample-database-jakarta-data
+	url = git@github.com:jinahya/db2-sample-database-jakarta-data.git
+	branch = develop
+[submodule "db2-sample-database-spring-data"]
+	path = db2-sample-database-spring-data
+	url = git@github.com:jinahya/db2-sample-database-spring-data.git
+	branch = develop
+[submodule "heads-of-governments-jakarta-data"]
+	path = heads-of-governments-jakarta-data
+	url = https://github.com/jinahya/heads-of-governments-jakarta-data.git
+	branch = develop
+[submodule "heads-of-governments-spring-data"]
+	path = heads-of-governments-spring-data
+	url = https://github.com/jinahya/heads-of-governments-spring-data.git
+	branch = develop
+[submodule "mysql-sakila-jakarta-data"]
+	path = mysql-sakila-jakarta-data
+	url = https://github.com/jinahya/mysql-sakila-jakarta-data.git
+	branch = develop
+[submodule "mysql-sakila-spring-data"]
+	path = mysql-sakila-spring-data
+	url = https://github.com/jinahya/mysql-sakila-spring-data.git
+	branch = develop
+[submodule "oracle-sample-schemas-jakarta-data"]
+	path = oracle-sample-schemas-jakarta-data
+	url = https://github.com/jinahya/oracle-sample-schemas-jakarta-data.git
+	branch = develop
+[submodule "oracle-sample-schemas-spring-data"]
+	path = oracle-sample-schemas-spring-data
+	url = https://github.com/jinahya/oracle-sample-schemas-spring-data.git
+	branch = develop
+[submodule "postgresql-demodb-jakarta-data"]
+	path = postgresql-demodb-jakarta-data
+	url = https://github.com/jinahya/postgresql-demodb-jakarta-data.git
+	branch = develop
+[submodule "postgresql-demodb-spring-data"]
+	path = postgresql-demodb-spring-data
+	url = https://github.com/jinahya/postgresql-demodb-spring-data.git
+	branch = develop
+[submodule "sqlserver-samples-jakarta-data"]
+	path = sqlserver-samples-jakarta-data
+	url = https://github.com/jinahya/sqlserver-samples-jakarta-data.git
+	branch = develop
+[submodule "sqlserver-samples-spring-data"]
+	path = sqlserver-samples-spring-data
+	url = https://github.com/jinahya/sqlserver-samples-spring-data.git
+	branch = develop
