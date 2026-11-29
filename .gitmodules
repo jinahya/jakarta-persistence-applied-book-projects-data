@@ -1,10 +1,10 @@
 [submodule "db2-sample-database-jakarta-data"]
 	path = db2-sample-database-jakarta-data
-	url = git@github.com:jinahya/db2-sample-database-jakarta-data.git
+	url = https://github.com/jinahya/db2-sample-database-jakarta-data.git
 	branch = develop
 [submodule "db2-sample-database-spring-data"]
 	path = db2-sample-database-spring-data
-	url = git@github.com:jinahya/db2-sample-database-spring-data.git
+	url = https://github.com/jinahya/db2-sample-database-spring-data.git
 	branch = develop
 [submodule "heads-of-governments-jakarta-data"]
 	path = heads-of-governments-jakarta-data

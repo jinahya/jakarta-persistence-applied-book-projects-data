@@ -1,4 +1,4 @@
-# jakarta-persistence-applied-book-data-projects
+# jakarta-persistence-applied-book-projects-data
 
 The Jakarta Data and Spring Data projects of *Jakarta Persistence Applied*, `*-jakarta-data` and `*-spring-data`, each
 a git submodule, at the commits the book is written against. They are repositories over the Jakarta Persistence
@@ -22,12 +22,12 @@ mappings of the `*-persistence` projects, which are in
 
 ## The parent POM
 
-`pom.xml`, at the top of this repository, is `io.github.jinahya:jakarta-persistence-applied-book-data-projects`, the
+`pom.xml`, at the top of this repository, is `io.github.jinahya:jakarta-persistence-applied-book-projects-data`, the
 parent of every project here, on `io.github.jinahya:jinahya-parent`.
 
 ```
 io.github.jinahya:jinahya-parent
-└── io.github.jinahya:jakarta-persistence-applied-book-data-projects
+└── io.github.jinahya:jakarta-persistence-applied-book-projects-data
     ├── db2-sample-database-jakarta-data       on the Jakarta EE BOM
     ├── db2-sample-database-spring-data        on Spring Boot
     ├── heads-of-governments-jakarta-data      on Quarkus
@@ -85,7 +85,7 @@ from `jakarta-persistence-applied-book-projects`. The parent was a repository of
 ## Cloning
 
 ```shell
-$ git clone --recurse-submodules https://github.com/jinahya/jakarta-persistence-applied-book-data-projects.git
+$ git clone --recurse-submodules https://github.com/jinahya/jakarta-persistence-applied-book-projects-data.git
 ```
 
 ## License
