@@ -199,6 +199,22 @@
           <artifactId>maven-failsafe-plugin</artifactId>
           <version>${version.maven-failsafe}</version>
         </plugin>
+        <!-- Unpinned, the site falls back to Maven's default maven-site-plugin (3.12.1, Doxia 1), -->
+        <!-- whose sink the latest maven-project-info-reports-plugin (Doxia 2) cannot render with: -->
+        <!-- its dependency-info, licenses, scm, ... reports are skipped with a LinkageError. Pinned -->
+        <!-- as jakarta-persistence-applied-book-projects pins them. -->
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-project-info-reports-plugin</artifactId>
+          <!-- https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-project-info-reports-plugin/versions -->
+          <version>3.9.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-site-plugin</artifactId>
+          <!-- https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-site-plugin/versions -->
+          <version>3.22.0</version>
+        </plugin>
       </plugins>
     </pluginManagement>
     <plugins>
