@@ -46,3 +46,11 @@
 	path = sqlserver-samples-spring-data
 	url = https://github.com/jinahya/sqlserver-samples-spring-data.git
 	branch = develop
+[submodule "imdb-non-commercial-datasets-jakarta-data"]
+	path = imdb-non-commercial-datasets-jakarta-data
+	url = https://github.com/jinahya/imdb-non-commercial-datasets-jakarta-data.git
+	branch = develop
+[submodule "imdb-non-commercial-datasets-spring-data"]
+	path = imdb-non-commercial-datasets-spring-data
+	url = https://github.com/jinahya/imdb-non-commercial-datasets-spring-data.git
+	branch = develop

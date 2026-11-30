@@ -11,6 +11,8 @@ mappings of the `*-persistence` projects, which are in
 | [`db2-sample-database-spring-data`](https://github.com/jinahya/db2-sample-database-spring-data) | Spring Data for the IBM Db2 SAMPLE database |
 | [`heads-of-governments-jakarta-data`](https://github.com/jinahya/heads-of-governments-jakarta-data) | Jakarta Data for the heads-of-governments database |
 | [`heads-of-governments-spring-data`](https://github.com/jinahya/heads-of-governments-spring-data) | Spring Data for the heads-of-governments database |
+| [`imdb-non-commercial-datasets-jakarta-data`](https://github.com/jinahya/imdb-non-commercial-datasets-jakarta-data) | Jakarta Data for the IMDb non-commercial datasets, a sample each reader builds |
+| [`imdb-non-commercial-datasets-spring-data`](https://github.com/jinahya/imdb-non-commercial-datasets-spring-data) | Spring Data for the IMDb non-commercial datasets, a sample each reader builds |
 | [`mysql-sakila-jakarta-data`](https://github.com/jinahya/mysql-sakila-jakarta-data) | Jakarta Data for the MySQL Sakila Sample Database |
 | [`mysql-sakila-spring-data`](https://github.com/jinahya/mysql-sakila-spring-data) | Spring Data for the MySQL Sakila Sample Database |
 | [`oracle-sample-schemas-jakarta-data`](https://github.com/jinahya/oracle-sample-schemas-jakarta-data) | Jakarta Data for the Oracle Database Sample Schemas |
@@ -32,6 +34,8 @@ io.github.jinahya:jinahya-parent
     ├── db2-sample-database-spring-data        on Spring Boot
     ├── heads-of-governments-jakarta-data      on Quarkus
     ├── heads-of-governments-spring-data       on Spring Boot
+    ├── imdb-non-commercial-datasets-jakarta-data   on Quarkus
+    ├── imdb-non-commercial-datasets-spring-data    on Spring Boot
     ├── mysql-sakila-jakarta-data              on the Jakarta EE BOM
     ├── mysql-sakila-spring-data               on Spring Boot
     ├── oracle-sample-schemas-jakarta-data     on the Jakarta EE BOM
